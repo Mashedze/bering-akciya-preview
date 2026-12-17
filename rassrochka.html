@@ -128,9 +128,33 @@ h2{font-size:clamp(30px,4vw,40px);line-height:1.1}
 @media(min-width:900px){.hero-text h1{font-size:clamp(31px,3.55vw,47px)}}
 @media(max-width:899px){.offer-term b{font-size:29px;line-height:1.1}.offer-term b br{display:initial}}
 @media(max-width:600px){.hero-text h1{font-size:clamp(25px,8vw,36px);line-height:1.12;text-wrap:initial}.hero-text h1 span{display:block}}
+
+/* Общий подвал посадочных */
+.bering-footer{background:#f2f0e6;border-top:1px solid #DDE7E6;padding:32px 0 36px;color:var(--ocean)}
+.bering-footer-inner{display:grid;grid-template-columns:145px minmax(0,1fr);align-items:center;gap:32px}
+.bering-footer-logo{display:block;color:inherit}
+.bering-footer-logo img{width:145px;height:auto}
+.bering-footer-legal{font-size:clamp(13px,1.15vw,15px);line-height:1.55;min-width:0;overflow-wrap:anywhere}
+.bering-footer-legal p{margin:0 0 10px}
+.bering-footer-legal .footer-disclaimers{margin:18px 0}
+.bering-footer-legal a,.bering-policy-link{color:var(--depth);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.bering-footer-legal .footer-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px 0}
+.bering-policy-link{border:0;background:transparent;font:inherit;font-weight:600;padding:0;cursor:pointer;text-align:left}
+.bering-footer-legal .footer-credit{margin:12px 0 0}
+.bering-policy{width:min(768px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:16px;background:#fff;color:var(--depth);overscroll-behavior:contain}
+.bering-policy::backdrop{background:rgba(0,41,56,.65)}
+.bering-policy-bar{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding:7px 20px;display:flex;justify-content:flex-end;z-index:1}
+.bering-policy-bar button{min-height:44px;background:transparent;color:var(--depth);border:0;font:inherit;font-weight:600;text-decoration:underline;cursor:pointer}
+.bering-policy-content{padding:clamp(20px,4vw,36px);line-height:1.55;font-size:15px;overflow-wrap:anywhere}
+.bering-policy-content h2{font-size:clamp(24px,3vw,34px);line-height:1.15}
+.bering-policy-content h3{margin:24px 0 10px;font-size:18px}
+.bering-policy-content p{margin:12px 0;color:var(--ocean)}
+.bering-policy-content a{color:var(--depth);text-decoration:underline}
+.risk-warning{border:1px solid #91BEB9;padding:12px;font-size:16px;color:var(--depth)}
+@media(max-width:700px){.bering-footer-inner{grid-template-columns:1fr;gap:18px}.bering-footer-logo img{width:120px}.bering-footer{padding:24px 0 28px}.bering-footer-legal{font-size:13px}}
 </style>
 </head>
-<body>
+<body id="top">
 <div class="wrap">
 
   <header class="header">
@@ -199,12 +223,67 @@ h2{font-size:clamp(30px,4vw,40px);line-height:1.1}
     </section>
   </main>
 
-  <footer class="footer" id="terms">
-    <img src="data:image/webp;base64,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" alt="ЖК «Беринг»">
-    <p>Условия рассрочки уточняйте в отделе продаж. Застройщик и рекламодатель ООО СЗ «Зелёный Город», ИНН 5405043964. Проектные декларации на сайте наш.дом.рф. Реклама. Предложение не является публичной офертой.</p>
-  </footer>
+  </div>
 
-</div>
+<footer class="bering-footer" id="terms">
+ <div class="wrap bering-footer-inner">
+  <a class="bering-footer-logo" href="#top" aria-label="В начало страницы"><img src="data:image/webp;base64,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" alt="ЖК «Беринг»"></a>
+  <div class="bering-footer-legal">
+   <p>Застройщик ООО СЗ «Зелёный Город», ИНН 5405043964.</p>
+   <div class="footer-disclaimers"><p>Рассрочка от застройщика без банка и ипотеки. Первоначальный взнос от 20%, ежемесячный платёж от 70 000 ₽. Срок рассрочки — до ввода дома в эксплуатацию. Условия и график платежей определяются индивидуально. Подробности в отделе продаж.</p></div>
+   <p>Информация на сайте носит информационный характер и не является публичной офертой. Проектные декларации на сайте наш.дом.рф. Подробности и актуальную информацию уточняйте у менеджеров отдела продаж.</p>
+        <div class="footer-links">
+          <a href="https://noviy-mir-bering.ru/assets/docs/house-3-declaration.pdf" target="_blank" rel="noopener">Декларация дома 3</a>
+          <button type="button" class="bering-policy-link" data-info="privacy">Политика конфиденциальности</button>
+        </div>
+        <p class="footer-credit">Дизайн и реклама — <a href="https://sodaa.ru/?utm_source=noviy-mir-bering" target="_blank" rel="noopener">СОДА</a></p>
+  </div>
+ </div>
+</footer>
+<dialog class="bering-policy" id="info-dialog" aria-labelledby="info-title">
+    <div class="bering-policy-bar">
+      <button type="button" class="text-button" data-close autofocus>Закрыть</button>
+    </div>
+    <div class="bering-policy-content">
+      <h2 id="info-title">Политика конфиденциальности персональных данных</h2>
+      <p>Эта политика распространяется на сведения, которые сайт ЖК «Беринг» <a href="https://noviy-mir-bering.ru/">https://noviy-mir-bering.ru</a> и его поддомены получают при посещении страниц, подборе квартиры и записи на экскурсию.</p>
+
+      <h3>1. Основные понятия</h3>
+      <p>Пользователь — посетитель сайта. Администрация — лица, которым поручены управление сайтом и организация обработки данных посетителей.</p>
+      <p>Персональные данные — сведения, по которым можно прямо или косвенно определить человека. Обработка включает сбор, запись, хранение, уточнение, использование, передачу, обезличивание, блокирование и удаление таких сведений. Конфиденциальность означает обязанность защищать их от раскрытия без законного основания.</p>
+      <p>IP-адрес — сетевой адрес устройства. Файлы cookie — небольшие записи, которые браузер сохраняет и передаёт при обращении к сайту.</p>
+
+      <h3>2. Область действия политики</h3>
+      <p>Политика описывает работу с данными на noviy-mir-bering.ru. На сторонних сайтах, доступных по ссылкам, действуют их собственные правила. Перед отправкой сведений пользователь может ознакомиться с условиями обработки и отказаться от заполнения формы.</p>
+
+      <h3>3. Какие сведения обрабатываются</h3>
+      <p>При записи на экскурсию пользователь указывает имя и телефон. При подборе квартиры через Marquiz он также сообщает, какая квартира его интересует, как он планирует её оплатить и когда предполагает совершить покупку.</p>
+      <p>При посещении страниц могут автоматически передаваться IP-адрес, данные cookie, сведения о браузере и операционной системе, время визита и адрес страницы перехода. Отключение cookie в браузере может повлиять на работу отдельных функций.</p>
+      <p>Для оценки работы сайта используется Яндекс Метрика. Код целей передаёт события прохождения вопросов, заполнения контактных полей и отправки заявок. Имя, телефон и выбранные ответы в параметры этих целей не включаются.</p>
+
+      <h3>4. Для чего нужны данные</h3>
+      <p>Администрация использует сведения, чтобы подобрать квартиры и условия покупки, ответить на вопросы, связаться с пользователем и согласовать экскурсию. Рекламные сообщения о проекте, ценах и специальных предложениях направляются при наличии согласия на рекламу.</p>
+      <p>Технические данные помогают выявлять ошибки, защищать сайт от злоупотреблений и оценивать, насколько удобно посетителям пользоваться формами.</p>
+
+      <h3>5. Порядок и сроки обработки</h3>
+      <p>Данные могут обрабатываться вручную и с помощью информационных систем. Основанием служит согласие пользователя или другое предусмотренное законом основание. Сведения хранятся до достижения цели обработки, если иной срок не установлен законом или договором. Когда основания для дальнейшей обработки прекращаются, данные удаляются или обезличиваются в предусмотренном законом порядке.</p>
+      <p>Для работы квиза и веб-аналитики используются сервисы Marquiz и Яндекс Метрика. Передача сведений государственным органам возможна в случаях и порядке, установленных законодательством России.</p>
+      <p>Администрация применяет организационные и технические меры защиты от утраты, изменения и неправомерного доступа к данным. При выявлении нарушения она принимает меры для устранения его последствий.</p>
+
+      <h3>6. Права пользователя и обязанности администрации</h3>
+      <p>Пользователь решает, какие сведения предоставить. Он вправе запросить информацию об их обработке, отозвать согласие, потребовать исправления неточных сведений, блокирования или уничтожения данных, которые получены незаконно либо больше не нужны для заявленной цели.</p>
+      <p>Администрация обязана рассмотреть обращение, обеспечить конфиденциальность данных и ограничить их использование заявленными целями. На время проверки спорных сведений их обработка блокируется в случаях, предусмотренных законом.</p>
+
+      <h3>7. Ответственность сторон</h3>
+      <p>Администрация отвечает за неправомерную обработку и разглашение сведений в соответствии с законодательством России. Пользователь отвечает за достоверность предоставленной информации и соблюдение прав других лиц при её передаче.</p>
+
+      <h3>8. Разрешение споров</h3>
+      <p>Пользователь может направить администрации письменную или электронную претензию. Ответ направляется в течение 30 календарных дней с момента получения претензии, если законом не установлен иной срок. При отсутствии соглашения стороны могут обратиться в суд в порядке, установленном законодательством России.</p>
+
+      <h3>9. Изменение политики</h3>
+      <p>Администрация может обновлять политику. Новая редакция действует с даты публикации на <a href="https://noviy-mir-bering.ru/">noviy-mir-bering.ru</a>, если в ней не указана другая дата вступления в силу.</p>
+    </div>
+  </dialog>
 
 <!-- Marquiz: тот же квиз, что в исходном макете -->
 <script>
@@ -218,6 +297,15 @@ h2{font-size:clamp(30px,4vw,40px);line-height:1.1}
   host: 'https://quiz.marquiz.ru', region: 'ru', id: '6b0ed04389a630000f7bf299',
   autoOpen: false, autoOpenFreq: 'once', openOnExit: false, disableOnMobile: false
 });
+</script>
+<script>
+(function(){
+const dialog=document.getElementById('info-dialog');
+const opener=document.querySelector('[data-info="privacy"]');
+opener.addEventListener('click',()=>dialog.showModal());
+dialog.querySelector('[data-close]').addEventListener('click',()=>dialog.close());
+dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
+})();
 </script>
 </body>
 </html>
