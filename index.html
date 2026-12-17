@@ -92,6 +92,36 @@ h2{font-size:clamp(30px,4vw,40px);line-height:1.1}
 .photo.window{background-size:452.5% auto;background-position:34.75177% 47.51958%}
 .photo.yard{background-size:452.5% auto;background-position:96.54255% 47.51958%}
 .photo.garage{background-size:452.5% auto;background-position:3.63475% 47.51958%}
+.title-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.offer{border:1.5px solid var(--water);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;gap:8px}
+.offer b{font-family:'Cormorant SC',Georgia,serif;font-weight:600;font-size:clamp(44px,4.5vw,56px);line-height:1;color:var(--current)}
+.offer span{font-size:17px;line-height:1.4;font-weight:500}
+.note{font-size:13px;color:var(--ocean)}
+
+
+.offers{grid-template-columns:repeat(3,minmax(0,1fr))}
+.offer{padding:clamp(20px,2.4vw,28px)}
+.offer b{font-size:clamp(30px,3.8vw,48px)}
+.offer-primary{background:var(--depth);border-color:var(--depth);color:#fff}
+.offer-primary b{color:#fff}
+.offer-primary b{white-space:nowrap}
+@media(min-width:900px){
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,3vw,40px)}
+.hero-text h1{width:100%;font-size:clamp(32px,3.6vw,48px);line-height:1.10;text-wrap:initial}
+.hero-text h1 span{display:block;white-space:nowrap}
+.hero-text p{max-width:100%}
+}
+@media(max-width:899px){
+.offers{grid-template-columns:1fr}
+.offer{padding:20px;gap:6px}
+.offer b{font-size:38px}
+.offer span{font-size:16px}
+}
+@media(max-width:600px){
+.title-row svg{display:none}
+.offer{padding:18px 20px}
+}
 </style>
 </head>
 <body>
@@ -105,7 +135,7 @@ h2{font-size:clamp(30px,4vw,40px);line-height:1.1}
   <main>
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-text">
-        <h1 id="hero-title">Видовые квартиры на&nbsp;первой линии Оби</h1>
+        <h1 id="hero-title"><span>Видовые квартиры</span> <span>на первой линии Оби</span></h1>
         <p>Траншевая ипотека с платежом <strong>от&nbsp;34&nbsp;704&nbsp;₽ в&nbsp;месяц</strong> до&nbsp;декабря 2028&nbsp;года.&#8288;<a href="#terms" aria-label="Условия ипотеки">*</a></p>
         <a class="btn" data-marquiz-trigger="popup" href="#popup:marquiz_6b0ed04389a630000f7bf299">Подобрать квартиру <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
       </div>
@@ -115,6 +145,19 @@ h2{font-size:clamp(30px,4vw,40px);line-height:1.1}
     </section>
 
 
+
+    <section class="section" aria-labelledby="offers-title">
+      <div class="title-row">
+        <h2 id="offers-title">Зимние условия покупки</h2>
+        <svg width="120" height="24" viewBox="0 0 120 24" fill="none" aria-hidden="true"><path d="M2 18 C 30 2, 60 2, 112 12" stroke="#E87417" stroke-width="2" stroke-dasharray="7 7" stroke-linecap="round"/><path d="M104 6 L114 12 L104 18" stroke="#E87417" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="offers">
+        <div class="offer offer-primary"><b>от 34&nbsp;704&nbsp;₽</b><span>в месяц по траншевой ипотеке до&nbsp;декабря 2028&nbsp;года*</span></div>
+        <div class="offer"><b>10%</b><span>первоначальный взнос для&nbsp;всех покупателей</span></div>
+        <div class="offer"><b>5%</b><span>первоначальный взнос с&nbsp;материнским капиталом</span></div>
+      </div>
+      <div class="note">* Полные условия — внизу страницы</div>
+    </section>
 
     <section class="section" aria-labelledby="why-title">
       <h2 id="why-title">Почему «Беринг»</h2>
