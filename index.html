@@ -122,6 +122,32 @@ h2{font-size:clamp(30px,4vw,40px);line-height:1.1}
 .title-row svg{display:none}
 .offer{padding:18px 20px}
 }
+
+.bering-footer{background:#f2f0e6;border-top:1px solid #DDE7E6;padding:32px 0 36px;color:var(--ocean)}
+.bering-footer-inner{display:grid;grid-template-columns:145px minmax(0,1fr);align-items:center;gap:32px}
+.bering-footer-logo{display:block;color:inherit}
+.bering-footer-logo img{width:145px;height:auto}
+.bering-footer-legal{font-size:clamp(13px,1.15vw,15px);line-height:1.55;min-width:0;overflow-wrap:anywhere}
+.bering-footer-legal p{margin:0 0 10px}
+.bering-footer-legal .footer-disclaimers{margin:18px 0}
+.bering-footer-legal a,.bering-policy-link{color:var(--depth);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.bering-footer-legal .footer-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px 0}
+.bering-policy-link{border:0;background:transparent;font:inherit;font-weight:600;padding:0;cursor:pointer;text-align:left}
+.bering-footer-legal .footer-credit{margin:12px 0 0}
+.bering-policy{width:min(768px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:16px;background:#fff;color:var(--depth);overscroll-behavior:contain}
+.bering-policy::backdrop{background:rgba(0,41,56,.65)}
+.bering-policy-bar{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding:7px 20px;display:flex;justify-content:flex-end;z-index:1}
+.bering-policy-bar button{min-height:44px;background:transparent;color:var(--depth);border:0;font:inherit;font-weight:600;text-decoration:underline;cursor:pointer}
+.bering-policy-content{padding:clamp(20px,4vw,36px);line-height:1.55;font-size:15px;overflow-wrap:anywhere}
+.bering-policy-content h2{font-size:clamp(24px,3vw,34px);line-height:1.15}
+.bering-policy-content h3{margin:24px 0 10px;font-size:18px}
+.bering-policy-content p{margin:12px 0;color:var(--ocean)}
+.bering-policy-content a{color:var(--depth);text-decoration:underline}
+.risk-warning{border:1px solid #91BEB9;padding:12px;font-size:16px;color:var(--depth)}
+@media(max-width:700px){.bering-footer-inner{grid-template-columns:1fr;gap:18px}.bering-footer-logo img{width:120px}.bering-footer{padding:24px 0 28px}.bering-footer-legal{font-size:13px}}
+
+.bering-footer-extra .bering-footer-legal{grid-column:2}
+@media(max-width:700px){.bering-footer-extra .bering-footer-legal{grid-column:1}}
 </style>
 </head>
 <body>
@@ -200,6 +226,64 @@ h2{font-size:clamp(30px,4vw,40px);line-height:1.1}
 
 </div>
 
+<section class="bering-footer bering-footer-extra" aria-label="Правовая информация">
+ <div class="wrap bering-footer-inner">
+  <div class="bering-footer-legal">
+   <p>Информация на сайте носит информационный характер и не является публичной офертой. Проектные декларации на сайте наш.дом.рф. Подробности и актуальную информацию уточняйте у менеджеров отдела продаж.</p>
+        <div class="footer-links">
+          <a href="https://noviy-mir-bering.ru/assets/docs/house-3-declaration.pdf" target="_blank" rel="noopener">Декларация дома 3</a>
+          <button type="button" class="bering-policy-link" data-info="privacy">Политика конфиденциальности</button>
+        </div>
+        <p class="footer-credit">Дизайн и реклама — <a href="https://sodaa.ru/?utm_source=noviy-mir-bering" target="_blank" rel="noopener">СОДА</a></p>
+  </div>
+ </div>
+</section>
+<dialog class="bering-policy" id="info-dialog" aria-labelledby="info-title">
+    <div class="bering-policy-bar">
+      <button type="button" class="text-button" data-close autofocus>Закрыть</button>
+    </div>
+    <div class="bering-policy-content">
+      <h2 id="info-title">Политика конфиденциальности персональных данных</h2>
+      <p>Эта политика распространяется на сведения, которые сайт ЖК «Беринг» <a href="https://noviy-mir-bering.ru/">https://noviy-mir-bering.ru</a> и его поддомены получают при посещении страниц, подборе квартиры и записи на экскурсию.</p>
+
+      <h3>1. Основные понятия</h3>
+      <p>Пользователь — посетитель сайта. Администрация — лица, которым поручены управление сайтом и организация обработки данных посетителей.</p>
+      <p>Персональные данные — сведения, по которым можно прямо или косвенно определить человека. Обработка включает сбор, запись, хранение, уточнение, использование, передачу, обезличивание, блокирование и удаление таких сведений. Конфиденциальность означает обязанность защищать их от раскрытия без законного основания.</p>
+      <p>IP-адрес — сетевой адрес устройства. Файлы cookie — небольшие записи, которые браузер сохраняет и передаёт при обращении к сайту.</p>
+
+      <h3>2. Область действия политики</h3>
+      <p>Политика описывает работу с данными на noviy-mir-bering.ru. На сторонних сайтах, доступных по ссылкам, действуют их собственные правила. Перед отправкой сведений пользователь может ознакомиться с условиями обработки и отказаться от заполнения формы.</p>
+
+      <h3>3. Какие сведения обрабатываются</h3>
+      <p>При записи на экскурсию пользователь указывает имя и телефон. При подборе квартиры через Marquiz он также сообщает, какая квартира его интересует, как он планирует её оплатить и когда предполагает совершить покупку.</p>
+      <p>При посещении страниц могут автоматически передаваться IP-адрес, данные cookie, сведения о браузере и операционной системе, время визита и адрес страницы перехода. Отключение cookie в браузере может повлиять на работу отдельных функций.</p>
+      <p>Для оценки работы сайта используется Яндекс Метрика. Код целей передаёт события прохождения вопросов, заполнения контактных полей и отправки заявок. Имя, телефон и выбранные ответы в параметры этих целей не включаются.</p>
+
+      <h3>4. Для чего нужны данные</h3>
+      <p>Администрация использует сведения, чтобы подобрать квартиры и условия покупки, ответить на вопросы, связаться с пользователем и согласовать экскурсию. Рекламные сообщения о проекте, ценах и специальных предложениях направляются при наличии согласия на рекламу.</p>
+      <p>Технические данные помогают выявлять ошибки, защищать сайт от злоупотреблений и оценивать, насколько удобно посетителям пользоваться формами.</p>
+
+      <h3>5. Порядок и сроки обработки</h3>
+      <p>Данные могут обрабатываться вручную и с помощью информационных систем. Основанием служит согласие пользователя или другое предусмотренное законом основание. Сведения хранятся до достижения цели обработки, если иной срок не установлен законом или договором. Когда основания для дальнейшей обработки прекращаются, данные удаляются или обезличиваются в предусмотренном законом порядке.</p>
+      <p>Для работы квиза и веб-аналитики используются сервисы Marquiz и Яндекс Метрика. Передача сведений государственным органам возможна в случаях и порядке, установленных законодательством России.</p>
+      <p>Администрация применяет организационные и технические меры защиты от утраты, изменения и неправомерного доступа к данным. При выявлении нарушения она принимает меры для устранения его последствий.</p>
+
+      <h3>6. Права пользователя и обязанности администрации</h3>
+      <p>Пользователь решает, какие сведения предоставить. Он вправе запросить информацию об их обработке, отозвать согласие, потребовать исправления неточных сведений, блокирования или уничтожения данных, которые получены незаконно либо больше не нужны для заявленной цели.</p>
+      <p>Администрация обязана рассмотреть обращение, обеспечить конфиденциальность данных и ограничить их использование заявленными целями. На время проверки спорных сведений их обработка блокируется в случаях, предусмотренных законом.</p>
+
+      <h3>7. Ответственность сторон</h3>
+      <p>Администрация отвечает за неправомерную обработку и разглашение сведений в соответствии с законодательством России. Пользователь отвечает за достоверность предоставленной информации и соблюдение прав других лиц при её передаче.</p>
+
+      <h3>8. Разрешение споров</h3>
+      <p>Пользователь может направить администрации письменную или электронную претензию. Ответ направляется в течение 30 календарных дней с момента получения претензии, если законом не установлен иной срок. При отсутствии соглашения стороны могут обратиться в суд в порядке, установленном законодательством России.</p>
+
+      <h3>9. Изменение политики</h3>
+      <p>Администрация может обновлять политику. Новая редакция действует с даты публикации на <a href="https://noviy-mir-bering.ru/">noviy-mir-bering.ru</a>, если в ней не указана другая дата вступления в силу.</p>
+    </div>
+  </dialog>
+
+
 <!-- Marquiz: тот же квиз, что в исходном макете -->
 <script>
 (function(w, d, s, o){
@@ -212,6 +296,15 @@ h2{font-size:clamp(30px,4vw,40px);line-height:1.1}
   host: '//quiz.marquiz.ru', region: 'ru', id: '6b0ed04389a630000f7bf299',
   autoOpen: false, autoOpenFreq: 'once', openOnExit: false, disableOnMobile: false
 });
+</script>
+<script>
+(function(){
+const dialog=document.getElementById('info-dialog');
+const opener=document.querySelector('[data-info="privacy"]');
+opener.addEventListener('click',()=>dialog.showModal());
+dialog.querySelector('[data-close]').addEventListener('click',()=>dialog.close());
+dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
+})();
 </script>
 </body>
 </html>
